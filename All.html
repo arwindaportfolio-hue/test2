@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roll</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="index.html"><img class="background" src="All-09.jpg"></a>
+    <div class="wrapper">
+        <div class="largeimg">
+            <img src="All-09.jpg">
+        </div>
+        <div class="smallimg">
+            <img onclick="displayImg(this)" src="All-01.jpg">
+            <img onclick="displayImg(this)" src="All-02.jpg">
+            <img onclick="displayImg(this)" src="All-03.jpg">
+            <img onclick="displayImg(this)" src="All-04.jpg">
+            <img onclick="displayImg(this)" src="All-05.jpg">
+            <img onclick="displayImg(this)" src="All-06.jpg">
+            <img onclick="displayImg(this)" src="All-07.jpg">
+            <img onclick="displayImg(this)" src="All-08.jpg">
+        </div>
+        <div class="smallimg2">
+            <img onclick="displayImg(this)" src="All-01.jpg">
+            <img onclick="displayImg(this)" src="All-02.jpg">
+            <img onclick="displayImg(this)" src="All-03.jpg">
+            <img onclick="displayImg(this)" src="All-04.jpg">
+            <img onclick="displayImg(this)" src="All-05.jpg">
+            <img onclick="displayImg(this)" src="All-06.jpg">
+            <img onclick="displayImg(this)" src="All-07.jpg">
+            <img onclick="displayImg(this)" src="All-08.jpg">
+        </div>
+    </div>
+</body>
+<script>
+    const largeimg = document.querySelector(".largeimg img");
+
+    function displayImg(img){
+        largeimg.src = img.src;
+    }
+</script>
+</html>

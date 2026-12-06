@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    object-fit: contain;
+}
+
+.left {
+    max-width: 70%;
+    max-height: auto;
+    opacity: 60%;
+}
+
+.right {
+    max-width: 40%;
+    max-height: auto;
+    display: flex-row;
+    position: absolute;
+}
+
+.photo1 {
+    position: absolute;
+    top: 7vh;
+    left: 22vw;
+    width: 17%;
+    height: auto;
+}
+
+.photo2 {
+    position: absolute;
+    top: 44vh;
+    left: 20vw;
+    width: 17%;
+    height: auto;
+}
+
+.photo3 {
+    position: absolute;
+    top: 82vh;
+    left: 22vw;
+    width: 17%;
+    height: auto;
+}
+
+.food {
+    position: absolute;
+    width: 100%;
+    height: auto;
+}
+
+.people {
+    position: absolute;
+    width: 100%;
+    height: auto; 
+}
+
+.walk{
+    position: absolute;
+    width: 100%;
+    height: auto;
+}
+
+.All{
+    position: absolute;
+    width: 100%;
+    height: auto;
+}
+
+.background{
+    position: absolute;
+    width: auto;
+    height: 120%;
+}
+
+.wrapper{
+    box-sizing: border-box;
+}
+
+.largeimg{
+    position: absolute;
+    left: 35vw;
+    top: 29vh;
+    margin-bottom: 20px;
+}
+
+.largeimg img{
+    width: 50%;
+    height: auto;
+}
+
+.smallimg{
+    position: absolute;
+    left: 2vw;
+    right: 0vw;
+    bottom: 5vh;
+    display: grid;
+    grid-template-columns: repeat(9,1fr);
+    gap: 50px;
+}
+
+.smallimg img{
+    width: 60%;
+    height: auto;
+    cursor: pointer;
+    opacity: 50%;
+}
+
+.smallimg2{
+    position: absolute;
+    left: 2vw;
+    right: 0vw;
+    top: 4vh;
+    display: grid;
+    grid-template-columns: repeat(9,1fr);
+    gap: 50px;
+}
+
+.smallimg2 img{
+    width: 60%;
+    height: auto;
+    cursor: pointer;
+    opacity: 50%;
+}
